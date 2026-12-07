@@ -6,16 +6,12 @@
 
 Construindo soluções, desenvolvendo software e explorando novas tecnologias.
 
-[🇧🇷 Português](./README.md)  
-[🇺🇸 English](./README.en.md)
+🇧🇷 [Português](./README.md) · 🇺🇸 [English](./README.en.md)
 
 <br>
 
-[![LinkedIn Label](https://img.shields.io/badge/REDE-3A3A3A?style=for-the-badge)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
-[![LinkedIn Button](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
-
-[![GitHub Label](https://img.shields.io/badge/CÓDIGO-3A3A3A?style=for-the-badge)](https://github.com/sarahvit)
-[![GitHub Button](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sarahvit)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sarahvit)
 
 </div>
 
