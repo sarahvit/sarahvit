@@ -1,16 +1,17 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # Sarah Vitória
 
 ### Full Stack Developer | Information Systems Student
 
-Building software, exploring technology and solving real-world problems.
+Building solutions, developing software, and exploring new technologies.
 
-\<a href="./README.md">   \<img src="[https://img.shields.io/badge/🇧🇷\_Português-333333?style=for-the-badge](https://img.shields.io/badge/🇧🇷_Português-333333?style=for-the-badge)" alt="Português"> \</a> \<a href="./README.en.md">   \<img src="[https://img.shields.io/badge/🇺🇸\_English-0A66C2?style=for-the-badge](https://img.shields.io/badge/🇺🇸_English-0A66C2?style=for-the-badge)" alt="English"> \</a>
+[![Português](https://img.shields.io/badge/Idioma-Portugu%C3%AAs-333333?style=for-the-badge)](./README.md)
+[![English](https://img.shields.io/badge/Language-English-0A66C2?style=for-the-badge)](./README.en.md)
 
 [LinkedIn](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/) · [GitHub](https://github.com/sarahvit)
 
-\</div>
+</div>
 
 ---
 
@@ -20,9 +21,9 @@ I'm an Information Systems student at the **State University of Montes Claros (U
 
 I'm interested in Software Engineering, Full Stack Development, Application Architecture, and technology-driven solutions.
 
-I have experience with backend and frontend development, API integration, relational databases, and application infrastructure.
+I have experience with backend and frontend development, API integration, relational databases, and application infrastructure. I enjoy understanding systems end to end, from data modeling and feature implementation to deployment and maintenance.
 
-I'm currently expanding my technical knowledge and **seeking professional opportunities in Software Development**, where I can contribute, gain experience, and continue growing as a developer.
+I'm currently expanding my software development skills and **seeking a professional opportunity in Software Development**, where I can contribute my knowledge, gain experience, and continue growing technically.
 
 ---
 
@@ -30,35 +31,35 @@ I'm currently expanding my technical knowledge and **seeking professional opport
 
 **Backend**
 
-
-
-\
-
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Livewire](https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Frontend**
 
-
-
-
-\
-
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Databases**
 
-\
-
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
 **Infrastructure & Tools**
 
-
-
-\
-
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **Data Science & Research**
 
-\
-
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
 
 ---
 
@@ -70,13 +71,13 @@ A system designed to support the clinical monitoring of patients with leprosy, i
 
 **Technologies:** PHP · Laravel · Livewire · Blade
 
-[View Repository](https://github.com/sarahvit/HansCare)
+[View repository](https://github.com/sarahvit/HansCare)
 
 ### 02. Ovitrack
 
-Collaborative project focused on monitoring entomological and epidemiological indicators related to dengue.
+Collaborative project focused on developing a platform for monitoring entomological and epidemiological indicators related to dengue.
 
-The platform integrates ovitrap data, image processing, and epidemiological information to support data analysis and public health surveillance.
+The system integrates ovitrap data, image processing, and epidemiological information to support data analysis and public health surveillance.
 
 **Technologies:** Next.js · React · TypeScript · Tailwind CSS · Python · FastAPI · PySUS
 
@@ -86,7 +87,7 @@ Collaborative web application designed to support nursing workflows and the moni
 
 **Technologies:** PHP · Laravel · Livewire · PostgreSQL · Docker
 
-[View Repository](https://github.com/TMamede/diabeet)
+[View repository](https://github.com/TMamede/diabeet)
 
 ### 04. Bioinformatics — Mushroom Classification
 
@@ -94,18 +95,18 @@ Academic project exploring machine learning techniques for mushroom classificati
 
 **Technologies:** Python · Jupyter Notebook · Machine Learning
 
-[View Repository](https://github.com/sarahvit/Bioinformatica_Secondary_Mushroom)
+[View repository](https://github.com/sarahvit/Bioinformatica_Secondary_Mushroom)
 
 ---
 
 ## Areas of Interest
 
-- Full Stack Development
-- Software Engineering and Architecture
-- API Development and System Integration
-- Database Design and Management
-- Artificial Intelligence and Machine Learning
-- Computer Science and Applied Research
+- Full Stack Development;
+- Software Engineering and Architecture;
+- API Development and System Integration;
+- Databases and Data Modeling;
+- Artificial Intelligence and Machine Learning;
+- Computer Science and Applied Research.
 
 ---
 
@@ -119,17 +120,13 @@ State University of Montes Claros — UNIMONTES
 
 ## Contact
 
-\<div align="center">
-
-\
-
-
-\</div>
+- [LinkedIn](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
+- [GitHub](https://github.com/sarahvit)
 
 ---
 
-\<div align="center">
+<div align="center">
 
-*Always learning, building, and exploring new possibilities in technology.*
+*Always learning, developing, and exploring new possibilities in technology.*
 
-\</div>
+</div>
