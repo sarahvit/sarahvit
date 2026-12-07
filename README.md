@@ -6,31 +6,14 @@
 
 Construindo soluções, desenvolvendo software e explorando novas tecnologias.
 
-<div align="center">
+[![Português](https://img.shields.io/badge/Idioma-Portugu%C3%AAs-0A66C2?style=for-the-badge)](./README.md)
+[![English](https://img.shields.io/badge/Language-English-333333?style=for-the-badge)](./README.en.md)
 
-<a href="./README.md">
-  <img src="https://img.shields.io/badge/🇧🇷_Português-0A66C2?style=for-the-badge" alt="Português">
-</a>
-<a href="./README.en.md">
-  <img src="https://img.shields.io/badge/🇺🇸_English-333333?style=for-the-badge" alt="English">
-</a>
+[LinkedIn](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/) · [GitHub](https://github.com/sarahvit)
 
-</div>
-<div align="center">
-
-<a href="https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/">
-  <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="https://github.com/sarahvit">
-  <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-</div>
 </div>
 
 ---
-
-<a id="português"></a>
 
 ## Sobre mim
 
@@ -64,7 +47,7 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de software
 **Banco de dados**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
 **Infraestrutura e ferramentas**
 
@@ -88,7 +71,7 @@ Sistema voltado ao apoio do acompanhamento clínico de pacientes com hanseníase
 
 **Tecnologias:** PHP · Laravel · Livewire · Blade
 
-[![Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=flat-square&logo=github)](https://github.com/sarahvit/HansCare)
+[Ver repositório](https://github.com/sarahvit/HansCare)
 
 ### 02. Ovitrack
 
@@ -104,7 +87,7 @@ Projeto colaborativo de desenvolvimento de um sistema web para apoio ao processo
 
 **Tecnologias:** PHP · Laravel · Livewire · PostgreSQL · Docker
 
-[![Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=flat-square&logo=github)](https://github.com/TMamede/diabeet)
+[Ver repositório](https://github.com/TMamede/diabeet)
 
 ### 04. Bioinformática — Classificação de Cogumelos
 
@@ -112,7 +95,7 @@ Projeto acadêmico que explora técnicas de aprendizado de máquina para classif
 
 **Tecnologias:** Python · Jupyter Notebook · Machine Learning
 
-[![Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=flat-square&logo=github)](https://github.com/sarahvit/Bioinformatica_Secondary_Mushroom)
+[Ver repositório](https://github.com/sarahvit/Bioinformatica_Secondary_Mushroom)
 
 ---
 
@@ -137,40 +120,8 @@ Universidade Estadual de Montes Claros — UNIMONTES
 
 ## Contato
 
-## Contato
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/">
-  <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="https://github.com/sarahvit">
-  <img src="https://img.shields.io/badge/GitHub-Seguir-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-</div>
-
----
-
-<a id="english"></a>
-
-## English
-
-Information Systems student at the **State University of Montes Claros (UNIMONTES)**, with hands-on experience in web application development.
-
-Interested in Full Stack Development, Software Engineering, Application Architecture, and technology-driven solutions.
-
-Currently expanding my technical skills and **seeking opportunities in Software Development** to contribute, gain professional experience, and continue growing as a developer.
-
-**Main technologies:** PHP · Laravel · Livewire · JavaScript · TypeScript · React · Next.js · Python · PostgreSQL · Docker.
-
-**Areas of interest:** Full Stack Development, Software Engineering, API Development, Database Design, and Artificial Intelligence.
-
-**Education:** B.Sc. in Information Systems — UNIMONTES.
-
-[LinkedIn](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/) · [GitHub](https://github.com/sarahvit)
-
-[Voltar ao português](#português)
+- [LinkedIn](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
+- [GitHub](https://github.com/sarahvit)
 
 ---
 
