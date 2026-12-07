@@ -6,12 +6,22 @@
 
 Construindo soluções, desenvolvendo software e explorando novas tecnologias.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
-[![GitHub](https://img.shields.io/badge/GitHub-sarahvit-181717?style=flat-square&logo=github)](https://github.com/sarahvit)
+[🇧🇷 Português](#português) · [🇺🇸 English](#english)
+<div align="center">
 
+<a href="https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/">
+  <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="https://github.com/sarahvit">
+  <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+
+</div>
 </div>
 
 ---
+
+<a id="português"></a>
 
 ## Sobre mim
 
@@ -118,10 +128,44 @@ Universidade Estadual de Montes Claros — UNIMONTES
 
 ## Contato
 
+## Contato
+
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sarah_Vitória-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
-[![GitHub](https://img.shields.io/badge/GitHub-sarahvit-181717?style=flat-square&logo=github)](https://github.com/sarahvit)
+<a href="https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/">
+  <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="https://github.com/sarahvit">
+  <img src="https://img.shields.io/badge/GitHub-Seguir-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+</a>
+
+</div>
+
+---
+
+<a id="english"></a>
+
+## English
+
+Information Systems student at the **State University of Montes Claros (UNIMONTES)**, with hands-on experience in web application development.
+
+Interested in Full Stack Development, Software Engineering, Application Architecture, and technology-driven solutions.
+
+Currently expanding my technical skills and **seeking opportunities in Software Development** to contribute, gain professional experience, and continue growing as a developer.
+
+**Main technologies:** PHP · Laravel · Livewire · JavaScript · TypeScript · React · Next.js · Python · PostgreSQL · Docker.
+
+**Areas of interest:** Full Stack Development, Software Engineering, API Development, Database Design, and Artificial Intelligence.
+
+**Education:** B.Sc. in Information Systems — UNIMONTES.
+
+[LinkedIn](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/) · [GitHub](https://github.com/sarahvit)
+
+[Voltar ao português](#português)
+
+---
+
+<div align="center">
 
 *Sempre aprendendo, desenvolvendo e explorando novas possibilidades na tecnologia.*
 
