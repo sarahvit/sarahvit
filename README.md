@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # Sarah Vitória
 
@@ -6,10 +6,16 @@
 
 Construindo soluções, desenvolvendo software e explorando novas tecnologias.
 
-[![Português](https://img.shields.io/badge/Idioma-Portugu%C3%AAs-0A66C2?style=for-the-badge)](./README.md)
-[![English](https://img.shields.io/badge/Language-English-333333?style=for-the-badge)](./README.en.md)
+[🇧🇷 Português](./README.md)  
+[🇺🇸 English](./README.en.md)
 
-[LinkedIn](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/) · [GitHub](https://github.com/sarahvit)
+<br>
+
+[![LinkedIn Label](https://img.shields.io/badge/REDE-3A3A3A?style=for-the-badge)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
+[![LinkedIn Button](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
+
+[![GitHub Label](https://img.shields.io/badge/CÓDIGO-3A3A3A?style=for-the-badge)](https://github.com/sarahvit)
+[![GitHub Button](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sarahvit)
 
 </div>
 
@@ -23,7 +29,7 @@ Tenho interesse em engenharia de software, desenvolvimento Full Stack, arquitetu
 
 Possuo experiência com desenvolvimento backend e frontend, integração de APIs, bancos de dados relacionais e infraestrutura de aplicações. Gosto de compreender os sistemas de ponta a ponta, desde a modelagem de dados e implementação de funcionalidades até a implantação e manutenção.
 
-Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de software e **buscando uma oportunidade profissional na área de desenvolvimento**, na qual possa contribuir com meus conhecimentos, adquirir experiência e continuar evoluindo tecnicamente.
+Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de software e **buscando uma oportunidade profissional na área de desenvolvimento de software**, na qual possa contribuir com meus conhecimentos, adquirir experiência e continuar evoluindo tecnicamente.
 
 ---
 
@@ -101,19 +107,18 @@ Projeto acadêmico que explora técnicas de aprendizado de máquina para classif
 
 ## Áreas de interesse
 
-- Desenvolvimento Full Stack;
-- Engenharia e arquitetura de software;
-- Desenvolvimento de APIs e integração de sistemas;
-- Banco de dados e modelagem de dados;
-- Inteligência Artificial e aprendizado de máquina;
-- Ciência da Computação e pesquisa aplicada.
+- Desenvolvimento Full Stack
+- Engenharia e arquitetura de software
+- Desenvolvimento de APIs e integração de sistemas
+- Banco de dados e modelagem de dados
+- Inteligência Artificial e aprendizado de máquina
+- Ciência da Computação e pesquisa aplicada
 
 ---
 
 ## Formação acadêmica
 
-**Bacharelado em Sistemas de Informação**
-
+**Bacharelado em Sistemas de Informação**  
 Universidade Estadual de Montes Claros — UNIMONTES
 
 ---
