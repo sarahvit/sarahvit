@@ -6,7 +6,16 @@
 
 Construindo soluções, desenvolvendo software e explorando novas tecnologias.
 
-[🇧🇷 Português](#português) · [🇺🇸 English](#english)
+<div align="center">
+
+<a href="./README.md">
+  <img src="https://img.shields.io/badge/🇧🇷_Português-0A66C2?style=for-the-badge" alt="Português">
+</a>
+<a href="./README.en.md">
+  <img src="https://img.shields.io/badge/🇺🇸_English-333333?style=for-the-badge" alt="English">
+</a>
+
+</div>
 <div align="center">
 
 <a href="https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/">
