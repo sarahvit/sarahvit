@@ -2,38 +2,30 @@
 
 # Sarah Vitória
 
-### Full Stack Developer | Information Systems Student
+### Desenvolvedora Full Stack | Estudante de Sistemas de Informação
 
-Building software, exploring technology and solving real-world problems.
+Construindo soluções, desenvolvendo software e explorando novas tecnologias.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
 [![GitHub](https://img.shields.io/badge/GitHub-sarahvit-181717?style=flat-square&logo=github)](https://github.com/sarahvit)
 
 </div>
 
 ---
 
-## About Me | Sobre mim
-
-🇧🇷
+## Sobre mim
 
 Sou estudante de **Sistemas de Informação na Universidade Estadual de Montes Claros (UNIMONTES)**, com experiência prática no desenvolvimento de aplicações web.
 
 Tenho interesse em engenharia de software, desenvolvimento Full Stack, arquitetura de aplicações e soluções tecnológicas para problemas reais.
 
-Gosto de compreender os sistemas de ponta a ponta: desde a modelagem de dados e implementação de funcionalidades até integração, implantação e manutenção.
+Possuo experiência com desenvolvimento backend e frontend, integração de APIs, bancos de dados relacionais e infraestrutura de aplicações. Gosto de compreender os sistemas de ponta a ponta, desde a modelagem de dados e implementação de funcionalidades até a implantação e manutenção.
 
-🇺🇸
-
-I'm an Information Systems student at the **State University of Montes Claros (UNIMONTES)**, with hands-on experience in web application development.
-
-I'm interested in software engineering, Full Stack development, application architecture, and technology-driven solutions.
-
-I enjoy understanding systems end to end, from data modeling and feature implementation to integration, deployment, and maintenance.
+Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de software e **buscando uma oportunidade profissional na área de desenvolvimento**, na qual possa contribuir com meus conhecimentos, adquirir experiência e continuar evoluindo tecnicamente.
 
 ---
 
-## Tech Stack
+## Tecnologias e ferramentas
 
 **Backend**
 
@@ -41,7 +33,6 @@ I enjoy understanding systems end to end, from data modeling and feature impleme
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Livewire](https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 **Frontend**
 
@@ -51,87 +42,87 @@ I enjoy understanding systems end to end, from data modeling and feature impleme
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Databases**
+**Banco de dados**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
 
-**Tools & Infrastructure**
+**Infraestrutura e ferramentas**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**Data Science & Research**
+**Ciência de dados e pesquisa**
 
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
 
 ---
 
-## Featured Projects | Projetos em destaque
+## Projetos em destaque
 
 ### 01. Hanseniase
 
-Clinical support system focused on patient registration, clinical assessments, and information management related to leprosy care.
+Sistema voltado ao apoio do acompanhamento clínico de pacientes com hanseníase, contemplando cadastro de pacientes, avaliações e gerenciamento de informações relacionadas ao processo de cuidado.
 
-**Technologies:** PHP · Laravel · Livewire · Blade
+**Tecnologias:** PHP · Laravel · Livewire · Blade
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/sarahvit/HansCare)
+[![Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=flat-square&logo=github)](https://github.com/sarahvit/HansCare)
 
 ### 02. Ovitrack
 
-Collaborative project focused on monitoring entomological and epidemiological indicators related to dengue.
+Projeto colaborativo de desenvolvimento de uma plataforma para monitoramento de indicadores entomológicos e epidemiológicos relacionados à dengue.
 
-The platform integrates ovitrap data, image processing, and epidemiological information to support data analysis and public health surveillance.
+O sistema integra dados de ovitrampas, processamento de imagens e informações epidemiológicas, permitindo acompanhar indicadores relevantes para análise e vigilância em saúde pública.
 
-**Technologies:** Next.js · React · TypeScript · Python · FastAPI · PySUS
+**Tecnologias:** Next.js · React · TypeScript · Tailwind CSS · Python · FastAPI · PySUS
 
 ### 03. SIPEDIA / Diabeet
 
-Collaborative web application designed to support nursing workflows and patient monitoring in diabetic foot care.
+Projeto colaborativo de desenvolvimento de um sistema web para apoio ao processo de enfermagem no acompanhamento de pacientes com pé diabético.
 
-**Technologies:** PHP · Laravel · Livewire · PostgreSQL · Docker
+**Tecnologias:** PHP · Laravel · Livewire · PostgreSQL · Docker
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/TMamede/diabeet)
+[![Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=flat-square&logo=github)](https://github.com/TMamede/diabeet)
 
-### 04. Bioinformatics — Mushroom Classification
+### 04. Bioinformática — Classificação de Cogumelos
 
-Academic research project exploring machine learning techniques for mushroom classification based on morphological characteristics.
+Projeto acadêmico que explora técnicas de aprendizado de máquina para classificação de cogumelos a partir de características morfológicas, envolvendo experimentação e análise de resultados.
 
-**Technologies:** Python · Jupyter Notebook · Machine Learning
+**Tecnologias:** Python · Jupyter Notebook · Machine Learning
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/sarahvit/Bioinformatica_Secondary_Mushroom)
-
----
-
-## Areas of Interest | Áreas de interesse
-
-- Full Stack Development
-- Software Engineering and Architecture
-- API Development and System Integration
-- Database Design and Management
-- Artificial Intelligence and Machine Learning
-- Computer Science and Applied Research
+[![Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=flat-square&logo=github)](https://github.com/sarahvit/Bioinformatica_Secondary_Mushroom)
 
 ---
 
-## Education | Formação acadêmica
+## Áreas de interesse
 
-**B.Sc. in Information Systems**
+- Desenvolvimento Full Stack;
+- Engenharia e arquitetura de software;
+- Desenvolvimento de APIs e integração de sistemas;
+- Banco de dados e modelagem de dados;
+- Inteligência Artificial e aprendizado de máquina;
+- Ciência da Computação e pesquisa aplicada.
+
+---
+
+## Formação acadêmica
+
+**Bacharelado em Sistemas de Informação**
 
 Universidade Estadual de Montes Claros — UNIMONTES
 
 ---
 
-## Let's Connect | Contato
+## Contato
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sarah_Vitória-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
 [![GitHub](https://img.shields.io/badge/GitHub-sarahvit-181717?style=flat-square&logo=github)](https://github.com/sarahvit)
 
-*Always learning, building, and exploring new possibilities in technology.*
+*Sempre aprendendo, desenvolvendo e explorando novas possibilidades na tecnologia.*
 
 </div>
