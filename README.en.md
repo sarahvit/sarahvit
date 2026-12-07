@@ -6,10 +6,16 @@
 
 Building solutions, developing software, and exploring new technologies.
 
-[![Português](https://img.shields.io/badge/Idioma-Portugu%C3%AAs-333333?style=for-the-badge)](./README.md)
-[![English](https://img.shields.io/badge/Language-English-0A66C2?style=for-the-badge)](./README.en.md)
+[🇧🇷 Português](./README.md)  
+[🇺🇸 English](./README.en.md)
 
-[LinkedIn](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/) · [GitHub](https://github.com/sarahvit)
+<br>
+
+[![LinkedIn Label](https://img.shields.io/badge/NETWORK-3A3A3A?style=for-the-badge)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
+[![LinkedIn Button](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarah-vit%C3%B3ria-590395264/)
+
+[![GitHub Label](https://img.shields.io/badge/CODE-3A3A3A?style=for-the-badge)](https://github.com/sarahvit)
+[![GitHub Button](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sarahvit)
 
 </div>
 
@@ -23,7 +29,7 @@ I'm interested in Software Engineering, Full Stack Development, Application Arch
 
 I have experience with backend and frontend development, API integration, relational databases, and application infrastructure. I enjoy understanding systems end to end, from data modeling and feature implementation to deployment and maintenance.
 
-I'm currently expanding my software development skills and **seeking a professional opportunity in Software Development**, where I can contribute my knowledge, gain experience, and continue growing technically.
+I'm currently improving my software development skills and **seeking a professional opportunity in Software Development**, where I can contribute my knowledge, gain experience, and continue growing technically.
 
 ---
 
@@ -101,19 +107,18 @@ Academic project exploring machine learning techniques for mushroom classificati
 
 ## Areas of Interest
 
-- Full Stack Development;
-- Software Engineering and Architecture;
-- API Development and System Integration;
-- Databases and Data Modeling;
-- Artificial Intelligence and Machine Learning;
-- Computer Science and Applied Research.
+- Full Stack Development
+- Software Engineering and Architecture
+- API Development and System Integration
+- Databases and Data Modeling
+- Artificial Intelligence and Machine Learning
+- Computer Science and Applied Research
 
 ---
 
 ## Education
 
-**B.Sc. in Information Systems**
-
+**B.Sc. in Information Systems**  
 State University of Montes Claros — UNIMONTES
 
 ---
