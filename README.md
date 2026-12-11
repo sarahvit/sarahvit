@@ -106,10 +106,6 @@ Projeto acadêmico que explora técnicas de aprendizado de máquina para classif
 - Desenvolvimento Full Stack
 - Engenharia e arquitetura de software
 - Desenvolvimento de APIs e integração de sistemas
-- Banco de dados e modelagem de dados
-- Inteligência Artificial e aprendizado de máquina
-- Ciência da Computação e pesquisa aplicada
-
 ---
 
 ## Formação acadêmica
