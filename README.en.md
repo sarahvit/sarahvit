@@ -105,11 +105,7 @@ Academic project exploring machine learning techniques for mushroom classificati
 
 - Full Stack Development
 - Software Engineering and Architecture
-- API Development and System Integration
-- Databases and Data Modeling
-- Artificial Intelligence and Machine Learning
-- Computer Science and Applied Research
-
+- API Development and System Integrati
 ---
 
 ## Education
